@@ -1,0 +1,21 @@
+name: Bug
+description: Algo não funciona como deveria
+labels: [bug]
+body:
+  - type: textarea
+    id: description
+    attributes:
+      label: O que aconteceu
+      description: Descreva o problema e o que você esperava.
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: Como reproduzir
+      placeholder: "1. Acesse...\n2. Clique em...\n3. Veja o erro"
+  - type: input
+    id: where
+    attributes:
+      label: Onde
+      description: Sistema, página ou ambiente (produção, homologação).
