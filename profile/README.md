@@ -21,11 +21,11 @@
   <tr>
     <td width="33%" valign="top">
       <h4>🎓 Acadêmico</h4>
-      Provas com correção automática, programação de aulas, plataforma de estudos para OAB e concursos, ambiente virtual de aprendizagem e totens de quiz.
+      Provas com correção automática, a Sala dos Professores (grade de aulas, metas e tarefas da docência), plataforma de estudos para OAB e concursos, ambiente virtual de aprendizagem e totens de quiz.
     </td>
     <td width="33%" valign="top">
       <h4>📊 Gestão</h4>
-      Acompanhamento de matrículas, painel financeiro, reserva de salas, patrimônio, demandas da coordenação e pesquisa de satisfação.
+      Acompanhamento de matrículas, painel financeiro, reserva de salas, patrimônio e pesquisa de satisfação.
     </td>
     <td width="33%" valign="top">
       <h4>📣 Comunicação e eventos</h4>
